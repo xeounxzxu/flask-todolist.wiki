@@ -1,5 +1,5 @@
 
-### Code 
+### Example Code 
 
 ```python
 from flask import Flask
